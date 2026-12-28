@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is a single self-contained HTML file, so there is no npm build.
+# These values override the build settings in the Netlify UI.
+[build]
+  command = "mkdir -p dist && cp mohan-portfolio.html dist/index.html"
+  publish = "dist"
